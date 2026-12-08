@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carousel Draft Uploader: Privacy Policy</title>
+<meta name="claude:search" content="Terms of Service and Privacy Policy for Carousel Draft Uploader, a personal desktop tool that sends the owner's own videos to their TikTok inbox as drafts. A plain, single-column legal page with two sections and links between them, like a short policy memo.">
+<link href="https://fonts.googleapis.com/css2?family=Spectral:wght@500&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: formal, calm memo
+   IDEA: a printed policy leaflet
+   PICTURE: none; the text is the object
+   COLOUR and TYPE: white, ink, ultramarine links; Spectral headings, Inter body
+   LAYOUT: one reading column, section links on top */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d0e18);--ink:light-dark(#14110f,#e9e7f2);--mute:light-dark(#5b5f6b,#a3a6b8);--acc:light-dark(#1d2bd8,#8f99ff);--rule:light-dark(#e2e4ea,#262a3d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+main{max-width:720px;margin:0 auto;padding:clamp(28px,5vw,64px) max(5vw,18px) 80px}
+h1{font:500 clamp(32px,5vw,44px)/1.08 Spectral,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+h2{font:500 30px/1.1 Spectral,Georgia,serif;margin:56px 0 6px;padding-top:24px;border-top:1px solid var(--rule)}
+h3{font-size:17px;margin:28px 0 4px}
+p,li{margin:0 0 12px}ul{padding-left:22px}
+.meta{color:var(--mute);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:8px 20px;margin:22px 0 8px}
+a{color:var(--acc)}a:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+html{scroll-padding-top:24px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<main>
+<h1>Carousel Draft Uploader</h1>
+<p class="meta">Terms of Service and Privacy Policy · Effective 8 December 2026</p>
+<p>Carousel Draft Uploader is a personal desktop tool. It runs on its owner's own computer and sends videos the owner made to the owner's own TikTok account as drafts, using TikTok's Content Posting API. It is not offered to the public and has no other users.</p>
+<nav><a href="terms.html">Terms of Service</a><a href="privacy.html">Privacy Policy</a></nav>
+
+<h2 id="privacy">Privacy Policy</h2>
+<h3>Data the tool receives from TikTok</h3>
+<ul>
+<li>An access token and refresh token, used only to upload drafts to your own account.</li>
+<li>Your TikTok open ID and basic profile information (scope <code>user.info.basic</code>), used only to confirm which account is signed in.</li>
+<li>The status of each upload (for example, delivered to inbox or failed).</li>
+</ul>
+<h3>Where it is stored</h3>
+<p>All data stays on your own computer, in the tool's local data folder. The tool has no server, database or analytics, and does not send your data anywhere except to TikTok's own API when you upload.</p>
+<h3>What the tool never does</h3>
+<ul>
+<li>It does not sell, share or rent any data.</li>
+<li>It does not read your followers, messages, comments or other videos.</li>
+<li>It does not post publicly on your behalf.</li>
+</ul>
+<h3>Retention and deletion</h3>
+<p>Tokens are kept until you sign out, revoke access or delete the tool's data folder. Revoking access in the TikTok app under Settings and privacy › Security › Apps and services stops all further access immediately.</p>
+<h3>Children</h3>
+<p>The tool is not intended for anyone under 18.</p>
+<h3>Changes</h3>
+<p>This policy may be updated on this page. The effective date above shows the latest version.</p>
+</main>
+</body>
+</html>
